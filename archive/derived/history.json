@@ -1979,6 +1979,26 @@
           "states_with_turnout": 28
         }
       }
+    },
+    {
+      "derived_version": "ab874c0e74e78fdaf5526896fdec1fed0aaf24f06fecccc813b3e43b7652a5fc",
+      "observed_at": "2026-12-05T19:19:15.912022+00:00",
+      "source_sha256": {
+        "votes": "8e0f37efb611d546df9dc3247708595d316958ee758c689a0abfa4ef42ee217a",
+        "turnout": "ff5f77d88c1e917ce924c4f43aa40e0a8fe87cd050d52bdf446b7759823b9d6e"
+      },
+      "coverage": {
+        "1": {
+          "states_with_votes": 28,
+          "municipalities_with_votes": 5757,
+          "states_with_turnout": 28
+        },
+        "2": {
+          "states_with_votes": 28,
+          "municipalities_with_votes": 5757,
+          "states_with_turnout": 28
+        }
+      }
     }
   ]
 }
