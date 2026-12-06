@@ -2019,6 +2019,26 @@
           "states_with_turnout": 28
         }
       }
+    },
+    {
+      "derived_version": "83f5a4920f965d6c6788be225ac3bc3be86da84beb3748d33b674f3cec49a48a",
+      "observed_at": "2026-12-06T10:28:15.557101+00:00",
+      "source_sha256": {
+        "votes": "d7ac4f63468559d001b204cc348f94837c11c95d4f5e1db913de8897582c4509",
+        "turnout": "066c714e1632aa1b83962eec89747b7508a59b43d26600663fcefd97da963477"
+      },
+      "coverage": {
+        "1": {
+          "states_with_votes": 28,
+          "municipalities_with_votes": 5757,
+          "states_with_turnout": 28
+        },
+        "2": {
+          "states_with_votes": 28,
+          "municipalities_with_votes": 5757,
+          "states_with_turnout": 28
+        }
+      }
     }
   ]
 }
