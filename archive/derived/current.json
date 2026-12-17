@@ -1,28 +1,28 @@
 {
   "status": "DERIVED_FROM_OFFICIAL_FILES_NOT_ORIGINAL_ARCHIVE",
-  "observed_at": "2026-12-17T13:15:13.987374+00:00",
-  "derived_version": "12bc9a86b07599ae79decd2c7cb2656a596f1da54feb1e4dfb7c37fb2477dade",
-  "data_path": "archive/derived/versions/12bc9a86b07599ae79decd2c7cb2656a596f1da54feb1e4dfb7c37fb2477dade/atlas.json",
+  "observed_at": "2026-12-17T18:30:06.267274+00:00",
+  "derived_version": "71473d1f2107474fca997b47816f4bd79f16ec464fcba0286b8fca70ca43f9b5",
+  "data_path": "archive/derived/versions/71473d1f2107474fca997b47816f4bd79f16ec464fcba0286b8fca70ca43f9b5/atlas.json",
   "sources": {
     "votes": {
       "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2026.zip",
       "id": "c807b826-21ff-4bcf-97ca-d86482656320",
       "metadata_sha256": "15744e8e18ee0e46aa1de5fc3ded74521c12681045c5ff7379e0e48ef6c3cbfd",
-      "sha256": "dfe9677cc6e1f855fdf1e2370283a108ab3b73363b9fb6ba6ed5e4ae03ef6210",
-      "size": 458828070,
-      "etag": "\"1b592926-662d34946c0a9\"",
-      "last_modified": "Thu, 17 Dec 2026 12:11:07 GMT",
-      "downloaded_at": "2026-12-17T13:15:12.606957+00:00"
+      "sha256": "15eac7617d1fab1245de6683a598b81c482c22f0babcd4f526c055d3106298f7",
+      "size": 455181781,
+      "etag": "\"1b2185d5-662d6aa200991\"",
+      "last_modified": "Thu, 17 Dec 2026 16:12:57 GMT",
+      "downloaded_at": "2026-12-17T18:30:04.735643+00:00"
     },
     "turnout": {
       "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/detalhe_votacao_munzona/detalhe_votacao_munzona_2026.zip",
       "id": "db2f6a49-a150-42a5-9aca-9ddd16d297f0",
       "metadata_sha256": "cc5b799ded192ac6fc09b9ee5814693909d7170d39a017185a9671acbbb94ddd",
-      "sha256": "4579fef2a3c5561e0e2437965714491642e8081c7a63071a109b89a0e8ffa1e1",
-      "size": 4186704,
-      "etag": "\"3fe250-662d07ab75642\"",
-      "last_modified": "Thu, 17 Dec 2026 08:50:11 GMT",
-      "downloaded_at": "2026-12-17T13:15:05.262557+00:00"
+      "sha256": "4424326a4c15ca2de4d95ee079913422261ad97774b0287e8cc203e6cc6d52c7",
+      "size": 4195886,
+      "etag": "\"40062e-662d640b8b853\"",
+      "last_modified": "Thu, 17 Dec 2026 15:43:28 GMT",
+      "downloaded_at": "2026-12-17T18:29:58.736506+00:00"
     }
   },
   "coverage": {
