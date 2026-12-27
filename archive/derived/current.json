@@ -1,18 +1,18 @@
 {
   "status": "DERIVED_FROM_OFFICIAL_FILES_NOT_ORIGINAL_ARCHIVE",
-  "observed_at": "2026-12-27T16:28:31.399568+00:00",
-  "derived_version": "74f5ee59bc91bf8b570d93a5355c39c470d34727737cbd4a82d198f1474f3a19",
-  "data_path": "archive/derived/versions/74f5ee59bc91bf8b570d93a5355c39c470d34727737cbd4a82d198f1474f3a19/atlas.json",
+  "observed_at": "2026-12-27T20:47:33.789370+00:00",
+  "derived_version": "8dd1a14381bea2a2e968218d769bf7b47add6ea0f4855c40182c8f857f93e614",
+  "data_path": "archive/derived/versions/8dd1a14381bea2a2e968218d769bf7b47add6ea0f4855c40182c8f857f93e614/atlas.json",
   "sources": {
     "votes": {
       "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2026.zip",
       "id": "c807b826-21ff-4bcf-97ca-d86482656320",
       "metadata_sha256": "15744e8e18ee0e46aa1de5fc3ded74521c12681045c5ff7379e0e48ef6c3cbfd",
-      "sha256": "9d455008cae1621a526291ebc964a6854db8323f5c75597e2cddf608790c586a",
-      "size": 469992909,
-      "etag": "\"1c0385cd-6639fc931a078\"",
-      "last_modified": "Sun, 27 Dec 2026 16:09:46 GMT",
-      "downloaded_at": "2026-12-27T16:28:30.006609+00:00"
+      "sha256": "00ccf6583f2d093acfc5de7ad20c0d604e595d458789d8deb38b1e11ff456299",
+      "size": 455538556,
+      "etag": "\"1b26f77c-663a321d4a93a\"",
+      "last_modified": "Sun, 27 Dec 2026 20:09:18 GMT",
+      "downloaded_at": "2026-12-27T20:47:32.247882+00:00"
     },
     "turnout": {
       "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/detalhe_votacao_munzona/detalhe_votacao_munzona_2026.zip",
@@ -22,7 +22,7 @@
       "size": 4209011,
       "etag": "\"403973-6639f8b7dc052\"",
       "last_modified": "Sun, 27 Dec 2026 15:52:31 GMT",
-      "downloaded_at": "2026-12-27T16:16:40.162416+00:00"
+      "downloaded_at": "2026-12-27T20:47:22.522409+00:00"
     }
   },
   "coverage": {
