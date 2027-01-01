@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T00:44:05.309300+00:00",
-  "status": "EXTRACTED",
+  "checked_at": "2027-01-01T08:27:47.815377+00:00",
+  "status": "SOURCE_HEADERS_UNCHANGED_NO_NEW_DOWNLOAD",
   "derived_version": "ff80fd8b450450ec2c14223d84dfd55e7055c85c83df2e9059f707cfa2fdb7d6"
 }
